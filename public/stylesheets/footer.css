@@ -1,0 +1,12 @@
+.footerItems {
+    display: flex;
+    gap: 14px;
+
+}
+footer {
+    width: 1440px;
+    padding-top: 120px;
+    padding-right: 112px;
+    padding-bottom: 30px;
+    padding-left: 112px;
+}
